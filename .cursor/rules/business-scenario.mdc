@@ -1,0 +1,11 @@
+---
+description:
+
+Business Scenario  
+
+“HelpDeskPro,” a SaaS startup, wants to empower its support team with a knowledge-centered AI assistant. The system should allow agents to query across large knowledge bases (FAQs, manuals, policies) while maintaining conversation threads and performing retrieval-augmented reasoning for more accurate answers. 
+
+Additionally, it should support document ingestion pipelines, background jobs (e.g., embedding generation), and provide a simple UI demo for agents to test it. 
+globs:
+alwaysApply: true
+---
